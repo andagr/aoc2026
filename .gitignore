@@ -1,3 +1,4 @@
-/target
+/rust/target
 /inputs
-/.idea
+/**/.idea
+.fake
